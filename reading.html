@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="images/main/icons/Logo.svg">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base-style.css">
+  <link rel="stylesheet" href="css/main-page-style.css">
+  <link rel="stylesheet" href="css/reading.css">
+  <title>Reading - BookOnline</title>
+</head>
+
+<body>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer__left-block">
+        <div class="footer__logo">
+          <a href="home-choose.html" class="footer__logo-link">
+            <img src="images/main/icons/Logo.svg" alt="Logo">
+            BookOnline
+          </a>
+        </div>
+        <div class="footer__seacrh">
+          <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none">
+            <rect width="20" height="20" fill="none"/>
+            <path d="M9.58317 17.5C13.9554 17.5 17.4998 13.9556 17.4998 9.58333C17.4998 5.21108 13.9554 1.66667 9.58317 1.66667C5.21092 1.66667 1.6665 5.21108 1.6665 9.58333C1.6665 13.9556 5.21092 17.5 9.58317 17.5ZM11.8545 15.0668C11.1572 15.3556 10.4001 15.5 9.58317 15.5C8.76625 15.5 8.00915 15.3556 7.31187 15.0668C6.61458 14.7779 5.97711 14.3447 5.39946 13.767C4.8218 13.1894 4.38857 12.5519 4.09974 11.8546C3.81092 11.1574 3.6665 10.4003 3.6665 9.58333C3.6665 8.76641 3.81091 8.00932 4.09974 7.31203C4.38856 6.61474 4.8218 5.97727 5.39946 5.39962C5.97711 4.82197 6.61458 4.38873 7.31187 4.0999C8.00915 3.81108 8.76625 3.66667 9.58317 3.66667C10.4001 3.66667 11.1572 3.81108 11.8545 4.09991C12.5518 4.38873 13.1892 4.82197 13.7669 5.39962C14.3445 5.97727 14.7778 6.61474 15.0666 7.31203C15.3554 8.00931 15.4998 8.76641 15.4998 9.58333C15.4998 10.4003 15.3554 11.1574 15.0666 11.8546C14.7778 12.5519 14.3445 13.1894 13.7669 13.767C13.1892 14.3447 12.5518 14.7779 11.8545 15.0668Z" fill="rgb(24,24,33)" fill-rule="evenodd"/>
+            <path d="M17.6261 19.0404L15.9594 17.3738L17.3736 15.9596L19.0403 17.6262L17.6261 19.0404ZM19.012 17.6262L19.0403 17.6262C19.4363 18.0222 19.4363 18.6445 19.0403 19.0404C18.6443 19.4364 18.022 19.4364 17.6261 19.0404L17.6261 19.0122L19.012 17.6262ZM15.9877 17.3738L15.9594 17.3738C15.5634 16.9778 15.5634 16.3555 15.9594 15.9596C16.3554 15.5636 16.9776 15.5636 17.3736 15.9596L17.3736 15.9878L15.9877 17.3738Z" fill="rgb(24,24,33)"/>
+          </svg>
+          <input class="footer__seacrh-input" type="text" placeholder="Search book, name, author...">
+        </div>
+      </div>
+      <div class="footer__profile">
+        <a class="footer__profile-avatar" href="profile.html">
+          <img src="images/main/Avatar.jpg" alt="">
+          Harleen Quinzel
+        </a>
+      </div>
+    </div>
+  </footer>
+  <main class="main">
+    <div class="reading-container">
+      <div class="reading-header">
+        <div class="reading-header-left">
+          <a href="home-choose.html" class="back-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 11H7.83L13.42 5.41L12 4L4 12L12 20L13.41 18.59L7.83 13H20V11Z" fill="currentColor"/>
+            </svg>
+            Back to Library
+          </a>
+          
+          <div class="book-info-mini">
+            <img src="images/main/release/Book cover-14.jpg" alt="Book cover">
+            <div>
+              <h2>Cô vợ thiên kim của tà thần</h2>
+              <p>Sở Dận</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reading-progress">
+          <span class="progress-text">Chapter 12 of 24</span>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" style="width: 45%"></div>
+          </div>
+          <span class="progress-text">45%</span>
+        </div>
+      </div>
+      <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+        <button class="nav-btn active" style="background: rgba(255, 193, 7, 0.2);" onclick="showContent('reader')">Reader</button>
+        <button class="nav-btn" onclick="showContent('chapters')">Chapters</button>
+        <button class="nav-btn" onclick="showContent('comments')">Comments</button>
+      </div>
+      <div id="reader-content">
+        <div class="reading-content">
+          <h2 class="chapter-title">Chapter 12: The Unexpected Meeting</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+          <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit.</p>
+          <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.</p>
+        </div>
+        <div class="reading-footer">
+          <div class="chapter-nav">
+            <a href="#" class="nav-btn disabled">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.41 7.41L14 6L8 12L14 18L15.41 16.59L10.83 12L15.41 7.41Z" fill="currentColor"/>
+              </svg>
+              Previous
+            </a>
+            <a href="#" class="nav-btn">
+              Next
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 6L8.59 7.41L13.17 12L8.59 16.59L10 18L16 12L10 6Z" fill="currentColor"/>
+              </svg>
+            </a>
+          </div>
+          <div class="reading-settings">
+            <button class="settings-icon" onclick="toggleFontPanel()">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 4v3h5v12h3V7h5V4H9zm-6 8h3v7h3v-7h3V9H3v3z"/>
+              </svg>
+            </button>
+            <button class="settings-icon">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-5-9h10v2H7z"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="chapters-content" style="display: none;">
+        <div class="chapter-list">
+          <h3>Chapters</h3>
+          <div class="chapter-item active">
+            <span class="chapter-number">Chapter 1: The Beginning</span>
+            <span class="chapter-date">45 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 2: New Horizons</span>
+            <span class="chapter-date">52 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 3: The Meeting</span>
+            <span class="chapter-date">48 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 4: Secrets Revealed</span>
+            <span class="chapter-date">60 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 5: The Journey</span>
+            <span class="chapter-date">55 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 6: Discovery</span>
+            <span class="chapter-date">42 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 7: Challenges</span>
+            <span class="chapter-date">58 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 8: The Truth</span>
+            <span class="chapter-date">47 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 9: Resolution</span>
+            <span class="chapter-date">51 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 10: New Beginnings</span>
+            <span class="chapter-date">49 pages</span>
+          </div>
+          <div class="chapter-item">
+            <span class="chapter-number">Chapter 11: Unexpected Twist</span>
+            <span class="chapter-date">53 pages</span>
+          </div>
+          <div class="chapter-item active">
+            <span class="chapter-number">Chapter 12: The Unexpected Meeting</span>
+            <span class="chapter-date">46 pages</span>
+          </div>
+        </div>
+      </div>
+      <div id="comments-content" style="display: none;">
+        <div class="comments-section">
+          <div class="comments-title">
+            <span>Comments</span>
+            <span class="comments-count">24 comments</span>
+          </div>
+          <div class="comment-input">
+            <img src="images/main/Avatar.jpg" alt="Your avatar">
+            <input type="text" placeholder="Write a comment...">
+            <button>Post</button>
+          </div>
+          <div class="comment">
+            <img src="images/main/Avatar.jpg" alt="User avatar">
+            <div class="comment-content">
+              <div class="comment-header">
+                <span class="comment-author">John Doe</span>
+                <span class="comment-time">2 hours ago</span>
+              </div>
+              <p class="comment-text">This chapter was amazing! Can't wait to read more. The character development is incredible.</p>
+              <div class="comment-actions">
+                <span class="comment-action liked">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.27 2 8.5C2 5.41 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.08C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.41 22 8.5C22 12.27 18.6 15.36 13.45 20.03L12 21.35Z"/>
+                  </svg>
+                  12
+                </span>
+                <span class="comment-action">Reply</span>
+              </div>
+            </div>
+          </div>
+          <div class="comment">
+            <img src="images/main/Avatar.jpg" alt="User avatar">
+            <div class="comment-content">
+              <div class="comment-header">
+                <span class="comment-author">Jane Smith</span>
+                <span class="comment-time">5 hours ago</span>
+              </div>
+              <p class="comment-text">The plot twist at the end caught me off guard! This author never disappoints. ❤️</p>
+              <div class="comment-actions">
+                <span class="comment-action">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.27 2 8.5C2 5.41 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.08C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.41 22 8.5C22 12.27 18.6 15.36 13.45 20.03L12 21.35Z"/>
+                  </svg>
+                  8
+                </span>
+                <span class="comment-action">Reply</span>
+              </div>
+            </div>
+          </div>
+          <div class="comment">
+            <img src="images/main/Avatar.jpg" alt="User avatar">
+            <div class="comment-content">
+              <div class="comment-header">
+                <span class="comment-author">Mike Johnson</span>
+                <span class="comment-time">1 day ago</span>
+              </div>
+              <p class="comment-text">Does anyone know when the next chapter will be released? I'm really getting into this story!</p>
+              <div class="comment-actions">
+                <span class="comment-action">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.27 2 8.5C2 5.41 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.08C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.41 22 8.5C22 12.27 18.6 15.36 13.45 20.03L12 21.35Z"/>
+                  </svg>
+                  5
+                </span>
+                <span class="comment-action">Reply</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="font-controls-panel" id="fontPanel" style="display: none;">
+        <button class="font-btn" onclick="changeFontSize('decrease')">A-</button>
+        <button class="font-btn" onclick="changeFontSize('reset')">A</button>
+        <button class="font-btn" onclick="changeFontSize('increase')">A+</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</body>
+</html>

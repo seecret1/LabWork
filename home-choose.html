@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/rateYo/2.3.2/jquery.rateyo.min.css">
+  <link rel="shortcut icon" href="images/main/icons/Logo.svg">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base-style.css">
+  <link rel="stylesheet" href="css/main-page-style.css">
+  <title>Choose Books</title>
+</head>
+
+<body>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer__left-block">
+        <div class="footer__logo">
+          <a class="footer__logo-link" href="#">
+            <img src="images/main/icons/Logo.svg" alt="Logo">
+            BookOnline
+          </a>
+        </div>
+        <div class="footer__seacrh">
+          <svg viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+            width="20.000000" height="20.000000" fill="none" customFrame="#000000">
+            <rect id="Search" width="20.000000" height="20.000000" x="0.000000" y="0.000000" />
+            <path id="Vector"
+              d="M9.58317 17.5C13.9554 17.5 17.4998 13.9556 17.4998 9.58333C17.4998 5.21108 13.9554 1.66667 9.58317 1.66667C5.21092 1.66667 1.6665 5.21108 1.6665 9.58333C1.6665 13.9556 5.21092 17.5 9.58317 17.5ZM11.8545 15.0668C11.1572 15.3556 10.4001 15.5 9.58317 15.5C8.76625 15.5 8.00915 15.3556 7.31187 15.0668C6.61458 14.7779 5.97711 14.3447 5.39946 13.767C4.8218 13.1894 4.38857 12.5519 4.09974 11.8546C3.81092 11.1574 3.6665 10.4003 3.6665 9.58333C3.6665 8.76641 3.81091 8.00932 4.09974 7.31203C4.38856 6.61474 4.8218 5.97727 5.39946 5.39962C5.97711 4.82197 6.61458 4.38873 7.31187 4.0999C8.00915 3.81108 8.76625 3.66667 9.58317 3.66667C10.4001 3.66667 11.1572 3.81108 11.8545 4.09991C12.5518 4.38873 13.1892 4.82197 13.7669 5.39962C14.3445 5.97727 14.7778 6.61474 15.0666 7.31203C15.3554 8.00931 15.4998 8.76641 15.4998 9.58333C15.4998 10.4003 15.3554 11.1574 15.0666 11.8546C14.7778 12.5519 14.3445 13.1894 13.7669 13.767C13.1892 14.3447 12.5518 14.7779 11.8545 15.0668Z"
+              fill="rgb(24,24,33)" fill-rule="evenodd" />
+            <path id="Vector"
+              d="M17.6261 19.0404L15.9594 17.3738L17.3736 15.9596L19.0403 17.6262L17.6261 19.0404ZM19.012 17.6262L19.0403 17.6262C19.4363 18.0222 19.4363 18.6445 19.0403 19.0404C18.6443 19.4364 18.022 19.4364 17.6261 19.0404L17.6261 19.0122L19.012 17.6262ZM15.9877 17.3738L15.9594 17.3738C15.5634 16.9778 15.5634 16.3555 15.9594 15.9596C16.3554 15.5636 16.9776 15.5636 17.3736 15.9596L17.3736 15.9878L15.9877 17.3738Z"
+              fill="rgb(24,24,33)" fill-rule="nonzero" />
+            <path id="Vector" opacity="0" />
+          </svg>
+          <input class="footer__seacrh-input" type="text" placeholder="Search book, name, author...">
+        </div>
+      </div>
+      <nav class="footer__navbar">
+        <ul class="navbar-list">
+          <li class="navbar-list-item dropdown">
+            <a class="navbar-link link" href="#">Browse ▼</a>
+            <ul class="dropdown-menu">
+              <li><a href="/bestsellers.html">Bestsellers</a></li>
+              <li><a href="/new-releases.html">New Releases</a></li>
+              <li><a href="/coming-soon.html">Coming Soon</a></li>
+              <li class="dropdown-divider"></li>
+              <li><a href="/all-books.html">All Books</a></li>
+            </ul>
+          </li>
+          <li class="navbar-list-item dropdown">
+            <a class="navbar-link link" href="#">Categories ▼</a>
+            <ul class="dropdown-menu">
+              <li><a href="/fiction.html">Fiction</a></li>
+              <li><a href="/non-fiction.html">Non-Fiction</a></li>
+              <li><a href="/romance.html">Romance</a></li>
+              <li><a href="/thriller.html">Thriller</a></li>
+              <li><a href="/science.html">Science</a></li>
+              <li><a href="/biography.html">Biography</a></li>
+            </ul>
+          </li>
+          <li class="navbar-list-item">
+            <a class="navbar-link link" href="/sign_in.html">Sign in</a>
+          </li>
+          <li class="navbar-list-item">
+            <a class="navbar-link link" href="/sign_up.html">Sign up</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="footer__profile">
+        <a class="footer__profile-avatar" href="profile.html">
+          <img src="images/main/Avatar.jpg" alt="">
+          Harleen Quinzel
+        </a>
+      </div>
+    </div>
+  </footer>
+  <main class="main">
+    <section class="main__posters-slider">
+      <div class="main-inner">
+        <div class="posters__slider-big">
+          <div class="poster__slide level-3 slide-left">
+            <img src="images/main/big-poster-4.jpg" alt="">
+          </div>
+          <div class="poster__slide level-2 slide-left">
+            <img src="images/main/big-poster-5.jpg" alt="">
+          </div>
+          <div class="poster__slide selected-slide">
+            <img src="images/main/big-poster-1.png" alt="">
+          </div>
+          <div class="poster__slide level-2 slide-right">
+            <img src="images/main/big-poster-2.jpg" alt="">
+          </div>
+          <div class="poster__slide level-3 slide-right">
+            <img src="images/main/big-poster-3.jpg" alt="">
+          </div>
+        </div>
+        <div class="posters__slider-mini">
+          <div class="poster__slide level-3 slide-left">
+            <img src="images/main/mini-poster-4.jpg" alt="">
+          </div>
+          <div class="poster__slide level-2 slide-left">
+            <img src="images/main/mini-poster-5.jpg" alt="">
+          </div>
+          <div class="poster__slide selected-slide">
+            <img src="images/main/mini-poster-1.jpg" alt="">
+          </div>
+          <div class="poster__slide level-2 slide-right">
+            <img src="images/main/mini-poster-2.jpg" alt="">
+          </div>
+          <div class="poster__slide level-3 slide-right">
+            <img src="images/main/mini-poster-3.jpg" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="main__new-release_slider">
+      <div class="release__container">
+        <div class="release__title">
+          New Release
+        </div>
+        <div class="release__slider">
+          <ul class="release__list">
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-14.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Cô vợ thiên kim của tà thần</h4>
+                  <p class="list-item-author">Sở Dận</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Romance</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Cảnh sát trưởng</h4>
+                  <p class="list-item-author">Phụng Nghĩa Thiên Nhai</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Thriller – Horror</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-2.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Công ty dọn dẹp hiện trường</h4>
+                  <p class="list-item-author">Cleaning Pioneer company</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Thriller – Horror</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-3.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Huấn luyện não bộ (Chìa khóa)</h4>
+                  <p class="list-item-author">Amy Brann</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Management</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-4.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Ác quỷ khoác áo blouse</h4>
+                  <p class="list-item-author">Lê Bảo Ngọc & Nguyễn Minh Thu</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Romance</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-5.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Khi anh chạy về phía em</h4>
+                  <p class="list-item-author">Trúc Dĩ</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Thriller – Horror</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-6.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">The Brothers Karamazov</h4>
+                  <p class="list-item-author">Fyodor Dostoevsky</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Imported books</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-7.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">The Sun Also Rises</h4>
+                  <p class="list-item-author">Ernest Hemingway</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Imported books</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-8.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">The Age of Innocence</h4>
+                  <p class="list-item-author">Edith Wharton</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Imported books</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-9.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Dracula</h4>
+                  <p class="list-item-author">Bram Stoker</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Imported books</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-10.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Mrs. Dalloway</h4>
+                  <p class="list-item-author">Virginia Woolf</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Imported books</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-11.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">The Count of Monte Cristo</h4>
+                  <p class="list-item-author">Alexandre Dumas</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Imported books</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-12.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">The Adventures of Huckleberry Finn</h4>
+                  <p class="list-item-author"></p>
+                </div>
+              </a>
+              <p class="list-item-genre">Imported books</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link">
+                <img src="images/main/release/Book cover-13.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Trong họa có phúc</h4>
+                  <p class="list-item-author">Vũ Thiên Tinh</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Romance</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="main__exclusive-release_slider">
+      <div class="release__container">
+        <div class="release__title">
+          Exclusive release
+        </div>
+        <div class="release__slider">
+          <ul class="release__list">
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-14.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Phượng hồ</h4>
+                  <p class="list-item-author">Phượng Khinh</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Romance</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Yêu giả cưới thật</h4>
+                  <p class="list-item-author">Mặc Tử Quy</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Modern</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-2.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Cực hạn mê đắm</h4>
+                  <p class="list-item-author">Thời Kinh Kinh</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Modern</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-3.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Mỗi lần tỉnh dậy đều trở thành ...</h4>
+                  <p class="list-item-author">Từ Tiểu Miêu</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Modern</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-4.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Tổ điều tra đặc biệt</h4>
+                  <p class="list-item-author">Từ Tiểu Miêu</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Modern</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-5.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Thái tử nhập vai</h4>
+                  <p class="list-item-author">Ám Hương</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Ancient</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-6.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Tướng quân đợi gả</h4>
+                  <p class="list-item-author">Mộng Tam Sinh</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Ancient</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-7.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Mỗi ngày chồng tôi diễn một vai</h4>
+                  <p class="list-item-author">Cẩm Hoàng</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Modern</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-8.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Nhật ký phá án</h4>
+                  <p class="list-item-author">Diên Bắc lão Cửu</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Thriller – Horror</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-9.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Chỉ cho phép hôn anh say đắm</h4>
+                  <p class="list-item-author">Mộ Thính Phong</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Modern</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-10.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">101 cách cua đổ đại lão hàng xóm</h4>
+                  <p class="list-item-author">Đồng Vu</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Modern</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-11.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Tên anh là thời gian</h4>
+                  <p class="list-item-author">Ân Tầm</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Modern</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-12.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Thịnh thế kiều y</h4>
+                  <p class="list-item-author">Phương Phương</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Ancient</p>
+            </li>
+            <li class="list-item">
+              <a class="list-item-link" href="#">
+                <img src="images/main/exclusive-release/Book cover-13.jpg" alt="">
+                <div class="list-item-text">
+                  <h4 class="list-item-name">Y phẩm phong hoa</h4>
+                  <p class="list-item-author">Tương Tư Tử</p>
+                </div>
+              </a>
+              <p class="list-item-genre">Ancient</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="selected-poster-panel">
+    <div class="selected-poster-panel__content">
+      <img src="" alt="Selected Poster" class="selected-poster-panel__img">
+      <h3 class="selected-poster-panel__title">Title</h3>
+      <p class="selected-poster-panel__author">Author</p>
+    </div>
+    <div class="selected-poster-panel__btns">
+      <div class="selected-poster-panel__rating">
+        Rating
+        <div id="rateYo"></div>
+      </div>
+      <a class="panel__btn-read" href="reading.html">
+        <svg viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+          width="30.000000" height="30.000000" fill="none">
+          <rect id="BookOpen" width="30.000000" height="30.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)"
+            fill-opacity="0" />
+          <path id="Vector"
+            d="M27.1875 5.625L18.75 5.625C18.0223 5.625 17.3046 5.79443 16.6537 6.11987C16.0028 6.44531 15.4366 6.91783 15 7.5C14.5634 6.91783 13.9972 6.44531 13.3463 6.11987C12.6954 5.79443 11.9777 5.625 11.25 5.625L2.8125 5.625C2.56386 5.625 2.3254 5.72377 2.14959 5.89959C1.97377 6.0754 1.875 6.31386 1.875 6.5625L1.875 23.4375C1.875 23.6861 1.97377 23.9246 2.14959 24.1004C2.3254 24.2762 2.56386 24.375 2.8125 24.375L11.25 24.375C11.9959 24.375 12.7113 24.6713 13.2387 25.1988C13.7662 25.7262 14.0625 26.4416 14.0625 27.1875C14.0625 27.4361 14.1613 27.6746 14.3371 27.8504C14.5129 28.0262 14.7514 28.125 15 28.125C15.2486 28.125 15.4871 28.0262 15.6629 27.8504C15.8387 27.6746 15.9375 27.4361 15.9375 27.1875C15.9375 26.4416 16.2338 25.7262 16.7613 25.1988C17.2887 24.6713 18.0041 24.375 18.75 24.375L27.1875 24.375C27.4361 24.375 27.6746 24.2762 27.8504 24.1004C28.0262 23.9246 28.125 23.6861 28.125 23.4375L28.125 6.5625C28.125 6.31386 28.0262 6.0754 27.8504 5.89959C27.6746 5.72377 27.4361 5.625 27.1875 5.625ZM11.25 22.5L3.75 22.5L3.75 7.5L11.25 7.5C11.9959 7.5 12.7113 7.79632 13.2387 8.32376C13.7662 8.85121 14.0625 9.56658 14.0625 10.3125L14.0625 23.4375C13.2519 22.8275 12.2645 22.4984 11.25 22.5ZM26.25 22.5L18.75 22.5C17.7355 22.4984 16.7481 22.8275 15.9375 23.4375L15.9375 10.3125C15.9375 9.56658 16.2338 8.85121 16.7613 8.32376C17.2887 7.79632 18.0041 7.5 18.75 7.5L26.25 7.5L26.25 22.5Z"
+            fill="rgb(255,255,255)" fill-rule="nonzero" />
+        </svg>
+        Reading
+      </a>
+      <ul class="panel__btns-list">
+        <li class="panel__list-btn">
+          <a class="panel__item-link">
+            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+              width="32.000000" height="32.000000" fill="none">
+              <rect id="Button Heart" width="32.000000" height="32.000000" x="0.000000" y="0.000000"
+                fill="rgb(255,255,255)" fill-opacity="0" />
+              <path id="Vector"
+                d="M27.8749 7.12499C26.5164 5.76981 24.6764 5.00772 22.7575 5.00538C20.8386 5.00304 18.9968 5.76063 17.6349 7.11249L15.9999 8.63124L14.3637 7.10749C13.0021 5.74975 11.157 4.98849 9.23416 4.99119C7.31133 4.99388 5.46832 5.76031 4.11057 7.12187C2.75283 8.48342 1.99157 10.3286 1.99427 12.2514C1.99697 14.1742 2.76339 16.0172 4.12495 17.375L15.2937 28.7075C15.3867 28.802 15.4977 28.877 15.62 28.9282C15.7423 28.9794 15.8736 29.0058 16.0062 29.0058C16.1388 29.0058 16.2701 28.9794 16.3924 28.9282C16.5147 28.877 16.6256 28.802 16.7187 28.7075L27.8749 17.375C29.2337 16.0155 29.9969 14.1721 29.9969 12.25C29.9969 10.3279 29.2337 8.48451 27.8749 7.12499ZM26.4562 15.97L15.9999 26.575L5.53745 15.96C4.55283 14.9754 3.99968 13.6399 3.99968 12.2475C3.99968 10.855 4.55283 9.51961 5.53745 8.53499C6.52207 7.55037 7.85749 6.99722 9.24995 6.99722C10.6424 6.99722 11.9778 7.55037 12.9624 8.53499L12.9874 8.55999L15.3187 10.7287C15.5038 10.901 15.7472 10.9967 15.9999 10.9967C16.2527 10.9967 16.4961 10.901 16.6812 10.7287L19.0124 8.55999L19.0374 8.53499C20.0227 7.55104 21.3585 6.99879 22.751 6.99972C24.1434 7.00066 25.4785 7.55471 26.4624 8.53999C27.4464 9.52527 27.9987 10.8611 27.9977 12.2535C27.9968 13.646 27.4427 14.981 26.4574 15.965L26.4562 15.97Z"
+                fill="rgb(24,24,33)" fill-rule="nonzero" />
+            </svg>
+          </a>
+        </li>
+        <li class="panel__list-btn">
+          <a class="panel__item-link">
+            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+              width="32.000000" height="32.000000" fill="none">
+              <rect id="Button save" width="32.000000" height="32.000000" x="0.000000" y="0.000000"
+                fill="rgb(255,255,255)" fill-opacity="0" />
+              <path id="Vector"
+                d="M23 4L9 4C8.46957 4 7.96086 4.21071 7.58579 4.58579C7.21071 4.96086 7 5.46957 7 6L7 28C7.00009 28.1785 7.04793 28.3537 7.13857 28.5074C7.22921 28.6611 7.35934 28.7878 7.51545 28.8743C7.67156 28.9607 7.84797 29.0039 8.02637 28.9992C8.20477 28.9944 8.37866 28.9421 8.53 28.8475L16 24.1787L23.4713 28.8475C23.6226 28.9418 23.7963 28.9939 23.9745 28.9984C24.1528 29.0029 24.3289 28.9598 24.4849 28.8733C24.6408 28.7869 24.7707 28.6603 24.8613 28.5068C24.9519 28.3532 24.9998 28.1783 25 28L25 6C25 5.46957 24.7893 4.96086 24.4142 4.58579C24.0391 4.21071 23.5304 4 23 4ZM23 26.1963L16.5287 22.1525C16.3698 22.0532 16.1862 22.0005 15.9987 22.0005C15.8113 22.0005 15.6277 22.0532 15.4688 22.1525L9 26.1963L9 6L23 6L23 26.1963Z"
+                fill="rgb(24,24,33)" fill-rule="nonzero" />
+            </svg>
+          </a>
+        </li>
+        <li class="panel__list-btn">
+          <a class="panel__item-link">
+            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+              width="32.000000" height="32.000000" fill="none">
+              <rect id="Button Share" width="32.000000" height="32.000000" x="0.000000" y="0.000000"
+                fill="rgb(255,255,255)" fill-opacity="0" />
+              <path id="Vector"
+                d="M22.0001 20C21.333 19.9998 20.6726 20.1334 20.0581 20.393C19.4436 20.6526 18.8875 21.0329 18.4226 21.5113L12.6601 17.8075C13.1133 16.6451 13.1133 15.3549 12.6601 14.1925L18.4226 10.4888C19.2881 11.3754 20.4521 11.9091 21.6888 11.9863C22.9255 12.0635 24.1468 11.6788 25.1159 10.9067C26.085 10.1346 26.733 9.03016 26.9341 7.80749C27.1352 6.58482 26.8751 5.33104 26.2043 4.28922C25.5335 3.2474 24.4998 2.49176 23.3035 2.16882C22.1073 1.84587 20.8337 1.97862 19.7297 2.54132C18.6258 3.10403 17.7701 4.05661 17.3286 5.21437C16.887 6.37213 16.8911 7.65259 17.3401 8.80751L11.5776 12.5113C10.8836 11.7989 9.99304 11.3096 9.0196 11.1059C8.04617 10.9023 7.03412 10.9936 6.11284 11.3681C5.19155 11.7427 4.40289 12.3834 3.84765 13.2085C3.29242 14.0336 2.99585 15.0055 2.99585 16C2.99585 16.9945 3.29242 17.9664 3.84765 18.7915C4.40289 19.6166 5.19155 20.2573 6.11284 20.6319C7.03412 21.0064 8.04617 21.0977 9.0196 20.8941C9.99304 20.6904 10.8836 20.2012 11.5776 19.4888L17.3401 23.1925C16.954 24.1882 16.8969 25.2813 17.177 26.3117C17.4572 27.3422 18.0599 28.2559 18.8969 28.9191C19.734 29.5822 20.7613 29.96 21.8285 29.997C22.8958 30.034 23.9468 29.7284 24.8278 29.1249C25.7088 28.5213 26.3734 27.6516 26.7243 26.643C27.0752 25.6344 27.0939 24.54 26.7778 23.52C26.4617 22.4999 25.8274 21.6079 24.9676 20.9745C24.1079 20.3411 23.0679 19.9996 22.0001 20ZM22.0001 4.00001C22.5934 4.00001 23.1734 4.17595 23.6668 4.5056C24.1601 4.83524 24.5446 5.30378 24.7717 5.85196C24.9988 6.40013 25.0582 7.00333 24.9424 7.58528C24.8267 8.16722 24.5409 8.70177 24.1214 9.12133C23.7018 9.54088 23.1673 9.82661 22.5853 9.94236C22.0034 10.0581 21.4002 9.99871 20.852 9.77164C20.3038 9.54458 19.8353 9.16006 19.5056 8.66672C19.176 8.17337 19.0001 7.59335 19.0001 7.00001C19.0001 6.20436 19.3161 5.44129 19.8787 4.87869C20.4413 4.31608 21.2044 4.00001 22.0001 4.00001ZM8.00006 19C7.40671 19 6.82669 18.8241 6.33335 18.4944C5.84 18.1648 5.45548 17.6962 5.22842 17.1481C5.00136 16.5999 4.94195 15.9967 5.0577 15.4147C5.17346 14.8328 5.45918 14.2982 5.87874 13.8787C6.29829 13.4591 6.83284 13.1734 7.41479 13.0576C7.99673 12.9419 8.59993 13.0013 9.14811 13.2284C9.69629 13.4554 10.1648 13.8399 10.4945 14.3333C10.8241 14.8266 11.0001 15.4067 11.0001 16C11.0001 16.7957 10.684 17.5587 10.1214 18.1213C9.55877 18.6839 8.79571 19 8.00006 19ZM22.0001 28C21.4067 28 20.8267 27.8241 20.3333 27.4944C19.84 27.1648 19.4555 26.6962 19.2284 26.1481C19.0014 25.5999 18.9419 24.9967 19.0577 24.4147C19.1735 23.8328 19.4592 23.2982 19.8787 22.8787C20.2983 22.4591 20.8328 22.1734 21.4148 22.0576C21.9967 21.9419 22.5999 22.0013 23.1481 22.2284C23.6963 22.4554 24.1648 22.8399 24.4945 23.3333C24.8241 23.8266 25.0001 24.4067 25.0001 25C25.0001 25.7957 24.684 26.5587 24.1214 27.1213C23.5588 27.6839 22.7957 28 22.0001 28Z"
+                fill="rgb(24,24,33)" fill-rule="nonzero" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/rateYo/2.3.2/jquery.rateyo.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="js/rate.js"></script>
+</body>
+
+</html>
